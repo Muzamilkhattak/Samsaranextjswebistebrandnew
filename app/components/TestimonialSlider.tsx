@@ -83,24 +83,44 @@ const REVIEWS: Review[] = [
 export default function TestimonialSlider() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const [cardsPerView, setCardsPerView] = useState(3);
   const touchStartX = useRef<number | null>(null);
 
+  useEffect(() => {
+    const handleResize = () => {
+      if (typeof window === "undefined") return;
+      if (window.innerWidth < 768) {
+        setCardsPerView(1);
+      } else if (window.innerWidth < 1024) {
+        setCardsPerView(2);
+      } else {
+        setCardsPerView(3);
+      }
+    };
+
+    handleResize();
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  const maxIndex = Math.max(0, REVIEWS.length - cardsPerView);
+
   const prevReview = () => {
-    setCurrentIndex((prev) => (prev === 0 ? REVIEWS.length - 1 : prev - 1));
+    setCurrentIndex((prev) => (prev <= 0 ? maxIndex : prev - 1));
   };
 
   const nextReview = () => {
-    setCurrentIndex((prev) => (prev === REVIEWS.length - 1 ? 0 : prev + 1));
+    setCurrentIndex((prev) => (prev >= maxIndex ? 0 : prev + 1));
   };
 
   // Autoplay
   useEffect(() => {
     if (isPaused) return;
     const timer = setInterval(() => {
-      setCurrentIndex((prev) => (prev === REVIEWS.length - 1 ? 0 : prev + 1));
-    }, 4000);
+      setCurrentIndex((prev) => (prev >= maxIndex ? 0 : prev + 1));
+    }, 4500);
     return () => clearInterval(timer);
-  }, [isPaused]);
+  }, [isPaused, maxIndex]);
 
   // Touch handlers for mobile swipe
   const handleTouchStart = (e: React.TouchEvent) => {
@@ -118,16 +138,43 @@ export default function TestimonialSlider() {
     touchStartX.current = null;
   };
 
+  const gap = cardsPerView === 3 ? 24 : cardsPerView === 2 ? 18 : 16;
+
   return (
     <section className="mb150 testimonials-section">
       <div className="container">
         <div className="mb50 relative">
-          <h2 className="highlight-color animate fadeIn text-center title-lg uppercase testimonials-header">
-            Patient Testimonials
-          </h2>
+          <div className="testimonials-header-bar">
+            <h2 className="highlight-color animate fadeIn text-center title-lg uppercase testimonials-header">
+              Patient Testimonials
+            </h2>
+            <div className="grc-nav-arrows">
+              <div 
+                className="swiper-button-testimonial-prev grc-arrow grc-arrow-prev" 
+                role="button" 
+                aria-label="Previous review"
+                onClick={(e) => { e.preventDefault(); prevReview(); }}
+              >
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+                  <path d="M6.5 8L3.5 5L6.5 2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+              </div>
+              <div 
+                className="swiper-button-testimonial-next grc-arrow grc-arrow-next" 
+                role="button" 
+                aria-label="Next review"
+                onClick={(e) => { e.preventDefault(); nextReview(); }}
+              >
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
+                  <path d="M3.5 2L6.5 5L3.5 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+              </div>
+            </div>
+          </div>
 
           <div 
             className="grc-wrapper"
+            style={{ maxWidth: '1280px', width: '100%', margin: '0 auto', padding: '0 8px', boxSizing: 'border-box' }}
             onMouseEnter={() => setIsPaused(true)}
             onMouseLeave={() => setIsPaused(false)}
             onTouchStart={handleTouchStart}
@@ -138,8 +185,9 @@ export default function TestimonialSlider() {
                 className="swiper-wrapper"
                 style={{
                   display: 'flex',
+                  gap: `${gap}px`,
                   transition: 'transform 0.5s cubic-bezier(0.25, 1, 0.5, 1)',
-                  transform: `translateX(-${currentIndex * 100}%)`,
+                  transform: `translateX(calc(-${currentIndex} * (100% + ${gap}px) / ${cardsPerView}))`,
                   width: '100%'
                 }}
               >
@@ -147,39 +195,22 @@ export default function TestimonialSlider() {
                   <div 
                     key={idx} 
                     className="swiper-slide"
-                    style={{ width: '100%', flexShrink: 0 }}
+                    style={{
+                      flex: `0 0 calc((100% - ${(cardsPerView - 1) * gap}px) / ${cardsPerView})`,
+                      maxWidth: `calc((100% - ${(cardsPerView - 1) * gap}px) / ${cardsPerView})`,
+                      boxSizing: 'border-box',
+                      display: 'flex'
+                    }}
                   >
-                    <div className="grc-card">
+                    <div className="grc-card" style={{ display: 'flex', flexDirection: 'column', width: '100%' }}>
                       <div className="grc-header">
                         <div className="grc-author">
                           <p className="grc-name">{review.name}</p>
                           <p className="grc-subtitle">{review.timeAgo}</p>
                         </div>
-                        <div className="grc-nav-arrows">
-                          <div 
-                            className="swiper-button-testimonial-prev grc-arrow grc-arrow-prev" 
-                            role="button" 
-                            aria-label="Previous review"
-                            onClick={(e) => { e.preventDefault(); prevReview(); }}
-                          >
-                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
-                              <path d="M6.5 8L3.5 5L6.5 2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
-                            </svg>
-                          </div>
-                          <div 
-                            className="swiper-button-testimonial-next grc-arrow grc-arrow-next" 
-                            role="button" 
-                            aria-label="Next review"
-                            onClick={(e) => { e.preventDefault(); nextReview(); }}
-                          >
-                            <svg width="10" height="10" viewBox="0 0 10 10" fill="none">
-                              <path d="M3.5 2L6.5 5L3.5 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
-                            </svg>
-                          </div>
-                        </div>
                       </div>
                       
-                      <div className="grc-bubble-box">
+                      <div className="grc-bubble-box" style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
                         <div className="grc-rating-row">
                           <div className="grc-stars-wrap">
                             <div className="grc-stars-icons">

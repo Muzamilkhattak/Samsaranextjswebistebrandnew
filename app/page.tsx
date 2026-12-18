@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import TestimonialSlider from './components/TestimonialSlider';
 import ScheduleConsultForm from '@/app/components/ScheduleConsultForm';
 import BannerSlider from './components/BannerSlider';
+import HolidayPromosSection from './components/HolidayPromosSection';
 
 export default function Home() {
   const [activeProcedure, setActiveProcedure] = useState<number | null>(null);
@@ -49,6 +50,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <HolidayPromosSection />
       <section className="mb50">
         <div className="container">
           <div className="mw1000">

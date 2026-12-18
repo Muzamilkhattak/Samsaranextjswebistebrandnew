@@ -102,10 +102,20 @@ const LEDGER_ITEMS: LedgerItem[] = [
     timelineCardArea: 'Under Eyes',
     bookingUrl: 'https://samsaraaestheticswellness.myaestheticrecord.com/online-booking',
   },
-  
-  
-  
- 
+  {
+    id: 'item-7',
+    category: 'hydrafacial',
+    title: 'HydraFacial Before & After',
+    beforeImg: '/assets/img/beforeandafterresults/beforehydrafacial.webp',
+    afterImg: '/assets/img/beforeandafterresults/afterhydrafacial.webp',
+    altBefore: 'Before HydraFacial Treatment',
+    altAfter: 'After HydraFacial Treatment',
+    area: 'Face',
+    timeline: 'Results immediately after',
+    timelineCardValue: 'Results immediately after',
+    timelineCardArea: 'Face',
+    bookingUrl: 'https://samsaraaestheticswellness.myaestheticrecord.com/online-booking',
+  },
 ];
 
 export default function BeforeAndAfterResultsPage() {

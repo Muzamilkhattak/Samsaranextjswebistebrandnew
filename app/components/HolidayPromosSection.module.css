@@ -1,0 +1,428 @@
+.section {
+  background: #F3F2F0 url('/assets/img/promos/light-marble.jpg') center/cover no-repeat;
+  padding: 120px 24px;
+  font-family: 'proxima-nova', 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 28.8px;
+  color: #000;
+  margin-bottom: 60px;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+}
+
+.heading {
+  font-family: 'novecento-sans', 'Jost', sans-serif;
+  font-weight: 300;
+  text-transform: uppercase;
+  margin: 0;
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: 1.2;
+}
+
+.headingHoliday {
+  color: #A08E7D;
+}
+
+.headingPromos {
+  color: #004438;
+}
+
+.eyebrowWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.eyebrowLine {
+  width: 120px;
+  height: 1px;
+  background: #B5A596;
+  flex-shrink: 0;
+}
+
+.eyebrowText {
+  font-size: 14.6px;
+  letter-spacing: 1.46px;
+  text-transform: uppercase;
+  color: #7D6B5B;
+  font-weight: 400;
+}
+
+.lead {
+  margin: 32px auto 0;
+  max-width: 680px;
+  font-weight: 300;
+  font-size: clamp(18px, 2.2vw, 23.4px);
+  line-height: 1.6;
+  color: #2B2B2B;
+}
+
+.cardShadow {
+  box-shadow:
+    0 2.8px 2.2px rgba(0, 0, 0, 0.02),
+    0 6.7px 5.3px rgba(0, 0, 0, 0.028),
+    0 12.5px 10px rgba(0, 0, 0, 0.035),
+    0 22.3px 17.9px rgba(0, 0, 0, 0.042),
+    0 41.8px 33.4px rgba(0, 0, 0, 0.05),
+    0 100px 80px rgba(0, 0, 0, 0.07);
+}
+
+.mainCard {
+  margin-top: 72px;
+  background: #fff;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.featuredPanel {
+  flex: 1 1 360px;
+  background: #0E2E26 url('/assets/img/promos/green-marble.jpg') center/cover no-repeat;
+  color: #fff;
+  padding: 56px 44px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.featuredEyebrow {
+  font-size: 14.6px;
+  letter-spacing: 1.46px;
+  text-transform: uppercase;
+  color: #C9B9A8;
+  font-weight: 400;
+}
+
+.featuredTitle {
+  font-family: 'novecento-sans', 'Jost', sans-serif;
+  font-weight: 300;
+  text-transform: uppercase;
+  margin: 0;
+  font-size: clamp(30px, 3.2vw, 40px);
+  line-height: 1.2;
+  color: #fff;
+}
+
+.featuredSub {
+  margin: 0;
+  color: #E4ECE8;
+}
+
+.featuredPrice {
+  font-family: 'novecento-sans', 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: clamp(68px, 7vw, 96px);
+  line-height: 1;
+  color: #fff;
+  margin-top: 8px;
+}
+
+.featuredCompare {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.featuredReg {
+  text-decoration: line-through;
+  color: #C9D6CF;
+}
+
+.featuredDivider {
+  width: 1px;
+  height: 16px;
+  background: #B5A596;
+}
+
+.featuredSave {
+  color: #E8D3B8;
+  font-weight: 400;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 20px 30px;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'novecento-sans', 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  opacity: 0.94;
+}
+
+.btnLight {
+  background: #F3F2F0 url('/assets/img/promos/light-marble.jpg') center/cover no-repeat;
+  color: #004438;
+}
+
+.btnLight:hover {
+  color: #183A2B;
+}
+
+.btnPrimary {
+  background: #004438;
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  color: #fff;
+  background: #183A2B;
+}
+
+.btnWhite {
+  background-color: #fff;
+  background-image: none;
+  color: #004438;
+}
+
+.offersPanel {
+  flex: 999 1 560px;
+  min-width: 0;
+  padding: 48px clamp(24px, 4vw, 56px);
+  box-sizing: border-box;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pill {
+  border-radius: 999px;
+  padding: 10px 22px;
+  min-height: 44px;
+  cursor: pointer;
+  font-family: 'novecento-sans', 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+}
+
+.pillActive {
+  background: #004438;
+  color: #fff;
+  border: 1px solid #004438;
+}
+
+.pillInactive {
+  background: #fff;
+  color: #2B2B2B;
+  border: 1px solid #DAD5CF;
+}
+
+.pillInactive:hover {
+  border-color: #004438;
+  color: #004438;
+}
+
+.tabLabel {
+  margin: 28px 0 4px;
+  font-size: 14.6px;
+  letter-spacing: 1.46px;
+  text-transform: uppercase;
+  color: #7D6B5B;
+  font-weight: 400;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid #E8E4DF;
+}
+
+.rowLast {
+  border-bottom: 0;
+}
+
+.rowTitle {
+  flex: 1 1 240px;
+  color: #000;
+}
+
+.rowSub {
+  font-size: 14px;
+  color: #6B6B6B;
+  line-height: 1.45;
+  margin-top: 2px;
+}
+
+.rowSubGold {
+  font-size: 14px;
+  color: #7D6B5B;
+  line-height: 1.45;
+  margin-top: 2px;
+}
+
+.reg {
+  font-size: 14px;
+  color: #6B6B6B;
+  text-decoration: line-through;
+}
+
+.price {
+  font-family: 'novecento-sans', 'Jost', sans-serif;
+  font-weight: 300;
+  font-size: 28px;
+  color: #004438;
+  min-width: 104px;
+  text-align: right;
+}
+
+.priceUnit {
+  font-size: 15px;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 64px;
+}
+
+.footerText {
+  margin: 0 auto;
+  max-width: 560px;
+  color: #2B2B2B;
+}
+
+.footerTitle {
+  font-family: 'novecento-sans', 'Jost', sans-serif;
+  font-weight: 300;
+  text-transform: uppercase;
+  color: #004438;
+  font-size: 20px;
+  letter-spacing: 1.6px;
+}
+
+.footerActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 64px 16px;
+    margin-bottom: 40px;
+    overflow-x: hidden;
+  }
+
+  .eyebrowWrap {
+    gap: 12px;
+  }
+
+  .eyebrowLine {
+    width: 32px;
+  }
+
+  .eyebrowText {
+    font-size: 12px;
+    letter-spacing: 1.1px;
+    line-height: 1.4;
+  }
+
+  .lead {
+    margin-top: 20px;
+  }
+
+  .mainCard {
+    margin-top: 40px;
+    flex-direction: column;
+  }
+
+  .featuredPanel {
+    flex: 1 1 100%;
+    width: 100%;
+    padding: 40px 20px;
+    gap: 14px;
+  }
+
+  .featuredCompare {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 14px;
+  }
+
+  .offersPanel {
+    flex: 1 1 100%;
+    width: 100%;
+    padding: 28px 20px;
+  }
+
+  .tabs {
+    gap: 8px;
+  }
+
+  .pill {
+    padding: 8px 16px;
+    min-height: 40px;
+    font-size: 13px;
+    letter-spacing: 0.9px;
+  }
+
+  .row {
+    gap: 4px 14px;
+    padding: 16px 0;
+  }
+
+  .rowTitle {
+    flex: 1 1 100%;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .price {
+    min-width: auto;
+    font-size: 24px;
+    text-align: left;
+  }
+
+  .footer {
+    margin-top: 44px;
+  }
+
+  .footerActions {
+    margin-top: 22px;
+    gap: 12px;
+  }
+
+  .footerActions .btn,
+  .featuredPanel .btn {
+    width: 100%;
+    max-width: 320px;
+    padding: 16px 24px;
+  }
+}

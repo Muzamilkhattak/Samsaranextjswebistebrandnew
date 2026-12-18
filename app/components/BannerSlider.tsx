@@ -12,28 +12,32 @@ export interface BannerSlide {
 }
 
 const DEFAULT_SLIDES: BannerSlide[] = [
+  {
+    id: 'Elegant Holiday Savings Promo Banner',
+    image: '/assets/img/Bannersliderimages/Elegant Holiday Savings Promo Banner.webp',
+    alt: 'Give a Little Glow At December',
+    link: 'https://samsaraaestheticswellness.myaestheticrecord.com/online-booking',
+    isExternal: true,
+  },
+
 
   {
-    id: 'Black-Friday',
-    image: '/assets/img/Bannersliderimages/Samsara 023 final banner sized-02.webp',
-    alt: 'Black Friday samsaramedspa Banner',
+    id: 'Black-Friday2',
+    image: '/assets/img/Bannersliderimages/Samsarageneralbanner.webp',
+    alt: 'Give a Little Glow At December',
     link: 'https://samsaraaestheticswellness.myaestheticrecord.com/online-booking',
     isExternal: true,
   },
   {
-    id: 'Cyber-Monday',
-    image: '/assets/img/Bannersliderimages/Samsara 023 final banner sized-03.webp',
-    alt: 'Cyber Monday Online Gift Card Offer',
-    link: 'https://samsaraaestheticswellness.myaestheticrecord.com/online-booking/giftcards',
+    id: 'Black-Friday',
+    image: '/assets/img/Bannersliderimages/Samsara 023 final banner sized-07.jpg.webp',
+    alt: 'Give a Little Glow At December',
+    link: 'https://samsaraaestheticswellness.myaestheticrecord.com/online-booking',
     isExternal: true,
   },
-  {
-    id: 'ai-experience',
-    image: '/assets/img/Bannersliderimages/Samsara 023 final banner sized-01.webp',
-    alt: 'Aesthetic Wellness AI Experience Banner',
-    link: '/transformation/',
-    isExternal: false,
-  },
+
+
+
 
 ];
 

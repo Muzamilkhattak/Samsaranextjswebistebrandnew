@@ -1,0 +1,1209 @@
+/* ==========================================================================
+   Laser Hair Removal Landing Page — Hero Section
+   Built exclusively with global Samsara Aesthetics & Wellness palette & fonts
+   ========================================================================== */
+
+.pageMain {
+  background-color: #ffffff;
+  color: #1f2a26;
+  overflow-x: clip;
+}
+
+.heroSection {
+  position: relative;
+  width: 100%;
+  /* Seamless atmospheric backdrop with split emerald-sage left & champagne-gold right glow.
+     Global layout offsets <main> by 80px, so padding-top adds the remaining clearance below .header */
+  padding-top: 132px;
+  padding-bottom: 56px;
+}
+
+.heroSection::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #faf7f3;
+  background-image:
+    radial-gradient(ellipse 56% 78% at 10% 42%, rgba(0, 68, 56, 0.14) 0%, rgba(0, 68, 56, 0.05) 48%, transparent 78%),
+    radial-gradient(ellipse 50% 78% at 88% 45%, rgba(232, 183, 131, 0.24) 0%, rgba(181, 165, 150, 0.16) 46%, transparent 78%),
+    linear-gradient(108deg, rgba(0, 68, 56, 0.09) 0%, #fcfbf8 48%, rgba(235, 217, 200, 0.42) 100%);
+}
+
+.heroContainer {
+  position: relative;
+  z-index: 2;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Main 2-column hero grid */
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: 52px;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+/* Rating Header */
+.reviewHeader {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.reviewStars {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #b58c42;
+  line-height: 1;
+}
+
+.reviewStars svg {
+  width: 15px;
+  height: 15px;
+  display: block;
+}
+
+.reviewText {
+  font-family: "proxima-nova", sans-serif;
+  font-size: 14.5px;
+  line-height: 1.3;
+  color: #4a5752;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.reviewScore {
+  font-weight: 700;
+  color: #004438;
+}
+
+/* Main H1 Display Heading */
+.heroTitle {
+  font-family: "novecento-sans", sans-serif;
+  font-size: clamp(34px, 3.8vw, 54px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: 0.025em;
+  color: #004438;
+  margin: 0 0 20px 0;
+  text-transform: uppercase;
+  max-width: 580px;
+}
+
+.heroTitleLine {
+  display: block;
+}
+
+.heroTitleAccent {
+  display: block;
+  color: #004438;
+}
+
+/* Subtitle Lead Copy */
+.heroDescription {
+  font-family: "proxima-nova", sans-serif;
+  font-size: clamp(16px, 1.25vw, 18px);
+  font-weight: 300;
+  line-height: 1.6;
+  color: #3b4742;
+  max-width: 530px;
+  margin: 0 0 26px 0;
+}
+
+/* Checkmark Bullet List */
+.heroChecklist {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 32px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.heroCheckItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "proxima-nova", sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+  font-weight: 400;
+  color: #24302c;
+}
+
+.checkIcon {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  color: #004438;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.checkIcon svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* CTA Buttons Row */
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 0;
+}
+
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 36px;
+  border-radius: 9999px;
+  background-color: #004438;
+  border: 1.5px solid #004438;
+  color: #ffffff !important;
+  font-family: "novecento-sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 68, 56, 0.18);
+  transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btnPrimary:hover,
+.btnPrimary:focus-visible {
+  background-color: #002e25;
+  border-color: #002e25;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 68, 56, 0.26);
+}
+
+.btnSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 28px;
+  border-radius: 9999px;
+  background-color: transparent;
+  border: 1.5px solid #24302c;
+  color: #24302c !important;
+  font-family: "proxima-nova", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btnSecondary:hover,
+.btnSecondary:focus-visible {
+  background-color: #004438;
+  border-color: #004438;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 68, 56, 0.14);
+}
+
+/* Right Column: Dual Side-by-Side Photo Cards */
+.heroMediaWrap {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.dualCardsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+  max-width: 550px;
+  align-items: stretch;
+}
+
+.photoCard {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #ece8e1;
+  aspect-ratio: 3 / 4;
+  min-height: 380px;
+  border: 1px solid rgba(181, 165, 150, 0.4);
+  box-shadow: 0 20px 48px rgba(0, 44, 35, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.photoCard:hover .cardImage {
+  transform: scale(1.04);
+}
+
+.cardBadge {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 9999px;
+  background: rgba(22, 34, 30, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-family: "proxima-nova", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+}
+
+.cardBadgeAfter {
+  max-width: calc(100% - 24px);
+  white-space: normal;
+  line-height: 1.3;
+}
+
+.badgeSep {
+  display: inline;
+}
+
+.badgeArea {
+  display: inline;
+}
+
+/* ==========================================================================
+   Treatment Areas Strip
+   ========================================================================== */
+.areasSection {
+  background-color: #faf7f3;
+  padding: 8px 0 52px;
+  position: relative;
+  z-index: 2;
+}
+
+.areasWrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 14px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.areaPill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 24px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  border: 1.5px solid #004438;
+  color: #004438;
+  font-family: "novecento-sans", sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 68, 56, 0.04);
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+  cursor: default;
+}
+
+.areaPill:hover {
+  background-color: #004438;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 68, 56, 0.14);
+}
+
+/* ==========================================================================
+   Section 2: Why Choose Samsara MedSpa
+   ========================================================================== */
+.whySection {
+  background-color: #ffffff;
+  padding: 26px 0 48px;
+}
+
+.whyTitle {
+  font-family: "novecento-sans", sans-serif;
+  font-size: clamp(26px, 2.75vw, 38px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+  color: #004438;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 0 36px 0;
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.whyCard {
+  background-color: #f7f5f2;
+  border: 1px solid rgba(181, 165, 150, 0.35);
+  border-radius: 12px;
+  padding: 34px 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.whyCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(181, 165, 150, 0.65);
+  box-shadow: 0 12px 28px rgba(0, 68, 56, 0.07);
+}
+
+.whyStat {
+  font-family: "proxima-nova", sans-serif;
+  font-size: clamp(28px, 2.5vw, 36px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: #004438;
+  margin: 0 0 10px 0;
+}
+
+.whyCardHeading {
+  font-family: "proxima-nova", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1f2b27;
+  margin: 0 0 8px 0;
+}
+
+.whyCardSub {
+  font-family: "proxima-nova", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.48;
+  color: #52615c;
+  max-width: 240px;
+  margin: 0;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1440px) {
+  .heroSection {
+    padding-top: 112px;
+  }
+}
+
+@media (max-width: 1280px) {
+  .heroSection {
+    padding-top: 106px;
+  }
+
+  .heroContainer {
+    padding: 0 32px;
+  }
+
+  .heroGrid {
+    gap: 36px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .heroTitle {
+    font-size: clamp(34px, 4vw, 48px);
+  }
+
+  .dualCardsGrid {
+    max-width: 480px;
+    gap: 16px;
+  }
+
+  .photoCard {
+    min-height: 340px;
+  }
+}
+
+@media (max-width: 900px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-bottom: 24px;
+  }
+
+  .heroMediaWrap {
+    order: -1;
+    justify-content: center;
+    padding-left: 0;
+  }
+
+  .heroContent {
+    order: 1;
+  }
+
+  .dualCardsGrid {
+    max-width: 500px;
+    margin: 0 auto;
+    gap: 16px;
+  }
+
+  .photoCard {
+    min-height: auto;
+    aspect-ratio: 3 / 4;
+    border-radius: 18px;
+  }
+
+  .whyGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+@media (max-width: 840px) {
+  .heroSection {
+    padding-top: 34px;
+    padding-bottom: 40px;
+  }
+
+  .heroSection::before {
+    bottom: 0;
+  }
+
+  .heroContainer {
+    padding: 0 20px;
+  }
+
+  .heroGrid {
+    gap: 28px;
+    margin-bottom: 24px;
+  }
+
+  .heroTitle {
+    font-size: clamp(28px, 6.8vw, 38px);
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+
+  .heroDescription {
+    font-size: 15.5px;
+    margin-bottom: 20px;
+  }
+
+  .heroChecklist {
+    margin-bottom: 26px;
+    gap: 11px;
+  }
+
+  .heroCheckItem {
+    font-size: 15px;
+  }
+
+  .heroActions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .btnPrimary,
+  .btnSecondary {
+    width: 100%;
+    text-align: center;
+    min-height: 50px;
+    padding: 15px 20px;
+    font-size: 14px;
+  }
+
+  .whySection {
+    padding: 20px 0 40px;
+  }
+
+  .whyTitle {
+    font-size: clamp(24px, 6.2vw, 32px);
+    margin-bottom: 24px;
+  }
+
+  .areasSection {
+    padding: 0 0 36px;
+  }
+
+  .areasWrap {
+    gap: 10px;
+  }
+
+  .areaPill {
+    padding: 9px 18px;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+  }
+}
+
+@media (max-width: 560px) {
+  .heroSection {
+    padding-top: 28px;
+    padding-bottom: 24px;
+  }
+
+  .heroTitle {
+    font-size: clamp(24px, 6.4vw, 32px);
+    line-height: 1.18;
+    margin-bottom: 14px;
+  }
+
+  .heroSection::before {
+    bottom: 0;
+  }
+
+  .dualCardsGrid {
+    gap: 10px;
+    max-width: 100%;
+  }
+
+  .photoCard {
+    border-radius: 14px;
+    aspect-ratio: 3 / 4;
+    min-height: auto;
+  }
+
+  .cardBadge {
+    bottom: 8px;
+    left: 8px;
+    padding: 5px 9px;
+    font-size: 11px;
+    border-radius: 9999px;
+  }
+
+  .cardBadgeAfter {
+    max-width: calc(100% - 16px);
+    padding: 5px 9px;
+    font-size: 10px;
+    line-height: 1.25;
+    white-space: normal;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .badgeSep {
+    display: none;
+  }
+
+  .badgeArea {
+    display: block;
+    opacity: 0.85;
+    font-size: 8.5px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .reviewHeader {
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .reviewStars svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .reviewText {
+    font-size: 13px;
+  }
+
+  .whyGrid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .whyCard {
+    padding: 24px 18px;
+  }
+
+  .areasSection {
+    padding: 0 0 24px;
+  }
+
+  .areasWrap {
+    gap: 8px 6px;
+  }
+
+  .areaPill {
+    padding: 7px 11px;
+    font-size: 10px;
+    letter-spacing: 0.03em;
+  }
+}
+
+/* ==========================================================================
+   Section 3: Laser Hair Removal Before & After
+   ========================================================================== */
+.beforeAfterSection {
+  background-color: #ffffff;
+  padding: 16px 0 48px;
+}
+
+.beforeAfterSection :global(.rowA) {
+  border-bottom: none;
+  padding: 28px 0 18px;
+}
+
+.beforeAfterDivider {
+  border-top: 1px solid #e8ecef;
+  padding-top: 20px;
+}
+
+@media (max-width: 840px) {
+  .beforeAfterSection {
+    padding: 8px 0 40px;
+  }
+
+  .beforeAfterSection :global(.rowA) {
+    padding: 20px 0 8px;
+  }
+
+  .beforeAfterDivider {
+    padding-top: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .beforeAfterSection :global(.ba-plain) {
+    height: 205px;
+    max-width: 100%;
+  }
+
+  .beforeAfterSection :global(.timeline-badge-card) {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .beforeAfterSection :global(.timeline-badge-header) {
+    justify-content: center;
+  }
+}
+
+/* ==========================================================================
+   Section 4: Why Get Your Laser Hair Removal at Samsara MedSpa
+   ========================================================================== */
+.whyGetSection {
+  background-color: #f7f5f2;
+  border-top: 1px solid rgba(181, 165, 150, 0.25);
+  padding: 72px 0 80px;
+}
+
+.whyGetTitle {
+  font-family: "novecento-sans", sans-serif;
+  font-size: clamp(23px, 2.3vw, 32px);
+  font-weight: 500;
+  line-height: 1.18;
+  letter-spacing: 0.02em;
+  color: #004438;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 0 auto 40px;
+  max-width: 1050px;
+}
+
+.whyGetGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.whyGetCard {
+  background-color: #ffffff;
+  border: 1px solid rgba(181, 165, 150, 0.32);
+  border-radius: 14px;
+  padding: 34px 28px;
+  text-align: left;
+  box-shadow: 0 8px 28px rgba(0, 44, 35, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.whyGetCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(181, 165, 150, 0.65);
+  box-shadow: 0 14px 34px rgba(0, 44, 35, 0.08);
+}
+
+.whyGetIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 9999px;
+  background: rgba(0, 68, 56, 0.07);
+  border: 1px solid rgba(181, 165, 150, 0.35);
+  color: #004438;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.whyGetIcon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.whyGetCardTitle {
+  font-family: "proxima-nova", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #004438;
+  margin: 0 0 10px 0;
+}
+
+.whyGetCardText {
+  font-family: "proxima-nova", sans-serif;
+  font-size: 14.5px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: #4f5e59;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .whyGetGrid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 840px) {
+  .whyGetSection {
+    padding: 52px 0 60px;
+  }
+
+  .whyGetTitle {
+    margin-bottom: 28px;
+  }
+
+  .whyGetCard {
+    padding: 28px 24px;
+  }
+}
+
+/* ==========================================================================
+   Section 5: Laser Hair Removal FAQs
+   ========================================================================== */
+.faqSection {
+  background-color: #ffffff;
+  border-top: 1px solid rgba(181, 165, 150, 0.25);
+  padding: 76px 0 80px;
+}
+
+.faqHeader {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.faqEyebrow {
+  font-family: "novecento-sans", sans-serif;
+  font-size: clamp(14px, 1.4vw, 18px);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #b5a596;
+  margin: 0 0 8px 0;
+}
+
+.faqTitle {
+  font-family: "novecento-sans", sans-serif;
+  font-size: clamp(26px, 2.8vw, 40px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #004438;
+  margin: 0;
+}
+
+.faqAccordion {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.faqItem {
+  border-bottom: 1px solid #e0d8d0;
+}
+
+.faqItem:first-child {
+  border-top: 1px solid #e0d8d0;
+}
+
+.faqTrigger {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 22px 40px 22px 0;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  font-family: "novecento-sans", sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #004438;
+  transition: color 0.25s ease;
+}
+
+.faqTrigger:hover,
+.faqTrigger:focus-visible {
+  color: #b5a596;
+  outline: none;
+}
+
+.faqPlus {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #004438;
+  transition: transform 0.3s ease, color 0.25s ease;
+}
+
+.faqItemOpen .faqPlus {
+  transform: translateY(-50%) rotate(45deg);
+  color: #b5a596;
+}
+
+.faqPanel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.35s ease, opacity 0.28s ease;
+}
+
+.faqItemOpen .faqPanel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.faqPanelInner {
+  overflow: hidden;
+}
+
+.faqAnswer {
+  font-family: "proxima-nova", sans-serif;
+  font-size: 15.5px;
+  font-weight: 300;
+  line-height: 1.65;
+  color: #4f5e59;
+  margin: 0;
+  padding-bottom: 22px;
+}
+
+/* ==========================================================================
+   Section 6: Patient Testimonials Slider Wrapper
+   ========================================================================== */
+.testimonialsBand {
+  background-color: #f7f5f2;
+  border-top: 1px solid rgba(181, 165, 150, 0.25);
+  padding: 72px 0 76px;
+}
+
+.testimonialsBand :global(.testimonials-section) {
+  margin-bottom: 0 !important;
+}
+
+.testimonialsBand :global(.mb50) {
+  margin-bottom: 0 !important;
+}
+
+.testimonialsBand :global(.animate) {
+  opacity: 1 !important;
+}
+
+.testimonialsBand :global(.container) {
+  max-width: 1320px !important;
+}
+
+.testimonialsBand :global(.grc-wrapper) {
+  max-width: 1280px !important;
+  padding: 0 !important;
+}
+
+.testimonialsBand :global(.testimonials-header-bar) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  max-width: 1280px;
+  margin: 0 auto 36px;
+  padding: 0 8px;
+}
+
+.testimonialsBand :global(.testimonials-header) {
+  font-size: clamp(26px, 2.8vw, 40px) !important;
+  font-weight: 400 !important;
+  line-height: 1.15 !important;
+  letter-spacing: 0.03em !important;
+  margin: 0 !important;
+  text-align: center;
+}
+
+.testimonialsBand :global(.testimonials-header-bar .grc-nav-arrows) {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.testimonialsBand :global(.testimonialSwiper) {
+  overflow: hidden !important;
+  width: 100%;
+}
+
+.testimonialsBand :global(.grc-bubble-box) {
+  background: #ffffff;
+  border: 1px solid rgba(181, 165, 150, 0.32);
+  box-shadow: 0 8px 26px rgba(0, 44, 35, 0.05);
+}
+
+.testimonialsBand :global(.grc-bubble-box::before) {
+  border-bottom-color: #ffffff;
+}
+
+.testimonialsBand :global(.grc-card),
+.testimonialsBand :global(.grc-bubble-box) {
+  border-radius: 14px;
+}
+
+.testimonialsBand :global(.grc-btn-wrap) {
+  margin-top: 28px;
+}
+
+@media (max-width: 840px) {
+  .faqSection {
+    padding: 52px 0 56px;
+  }
+
+  .faqHeader {
+    margin-bottom: 30px;
+  }
+
+  .faqTrigger {
+    font-size: 15px;
+    line-height: 1.4;
+    padding: 18px 36px 18px 0;
+  }
+
+  .faqAnswer {
+    font-size: 14.5px;
+    padding-bottom: 18px;
+  }
+
+  .testimonialsBand {
+    padding: 48px 0 56px;
+  }
+
+  .testimonialsBand :global(.container) {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+
+  .testimonialsBand :global(.grc-wrapper) {
+    padding: 0 !important;
+  }
+
+  .testimonialsBand :global(.testimonials-header-bar) {
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .testimonialsBand :global(.testimonials-header-bar .grc-nav-arrows) {
+    position: static;
+    transform: none;
+    margin: 0 auto;
+  }
+}
+
+/* ==========================================================================
+   Section 7: Ready to Get Started CTA Section
+   ========================================================================== */
+.ctaReadySection {
+  position: relative;
+  overflow: visible;
+  padding: 90px 20px;
+  text-align: center;
+  background-image: url("/assets/img/bg/marble-green-01.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.ctaReadyOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 30, 20, 0.52);
+  pointer-events: none;
+}
+
+.ctaReadyInner {
+  position: relative;
+  z-index: 2;
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.ctaGoldRuleTop {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(253deg, #613e19 13.22%, #e8b783 50.39%, #623f1b 82.95%);
+  margin: 0 auto 28px;
+  border-radius: 2px;
+}
+
+.ctaGoldRuleBottom {
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(253deg, #613e19 13.22%, #e8b783 50.39%, #623f1b 82.95%);
+  margin: 38px auto 0;
+  border-radius: 2px;
+}
+
+.ctaReadyHeading {
+  font-family: "manhattan", serif;
+  font-weight: 400;
+  font-size: clamp(28px, 5.2vw, 68px);
+  color: #ffffff;
+  margin: 0 0 20px;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ctaReadyText {
+  font-family: "proxima-nova", sans-serif;
+  font-size: clamp(15px, 1.5vw, 18px);
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 520px;
+  margin: 0 auto 38px;
+  line-height: 1.7;
+  font-weight: 400;
+  text-align: center;
+}
+
+.ctaReadyButton {
+  font-family: "novecento-sans", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 18px 48px;
+  border-radius: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-decoration: none;
+  background: url("/assets/img/bg/marble-grey.jpg") center / cover;
+  color: #004438 !important;
+  border: none;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.22);
+}
+
+.ctaReadyButton:hover,
+.ctaReadyButton:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.32);
+  color: #004438 !important;
+}
+
+.ctaReadyArrow {
+  height: 14px;
+  transition: transform 0.35s ease;
+}
+
+.ctaReadyButton:hover .ctaReadyArrow {
+  transform: translateX(3px);
+}
+
+@media (max-width: 768px) {
+  .ctaReadySection {
+    padding: 64px 16px;
+  }
+
+  .ctaReadyInner {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  .ctaReadyHeading {
+    white-space: normal;
+    font-size: clamp(30px, 8.2vw, 44px);
+  }
+
+  .ctaReadyText {
+    font-size: 15px;
+    margin-bottom: 30px;
+  }
+
+  .ctaReadyButton {
+    padding: 16px 38px;
+  }
+}

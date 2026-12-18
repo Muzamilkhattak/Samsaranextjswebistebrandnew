@@ -2,44 +2,9 @@
 import React from 'react';
 import Link from 'next/link';
 import ScheduleConsultForm from '@/app/components/ScheduleConsultForm';
+import TestimonialSlider from '@/app/components/TestimonialSlider';
 
 export default function Testimonials() {
-  React.useEffect(() => {
-    const initSwiper = () => {
-      if (typeof window !== 'undefined' && (window as any).Swiper) {
-        new (window as any).Swiper('.testimonialSwiper', {
-          slidesPerView: 1,
-          spaceBetween: 30,
-          loop: true,
-          navigation: {
-            nextEl: '.swiper-button-testimonial-next',
-            prevEl: '.swiper-button-testimonial-prev',
-          },
-          autoplay: {
-            delay: 5000,
-            disableOnInteraction: false,
-          },
-          speed: 800,
-          effect: 'slide',
-        });
-      }
-    };
-
-    if (!(window as any).Swiper) {
-      const script = document.createElement('script');
-      script.src = 'https://unpkg.com/swiper@6.8.4/swiper-bundle.min.js';
-      script.onload = initSwiper;
-      document.body.appendChild(script);
-
-      const link = document.createElement('link');
-      link.rel = 'stylesheet';
-      link.href = 'https://unpkg.com/swiper@6.8.4/swiper-bundle.min.css';
-      document.head.appendChild(link);
-    } else {
-      initSwiper();
-    }
-  }, []);
-
   return (
     <main>
       <style dangerouslySetInnerHTML={{__html: `
@@ -50,8 +15,8 @@ export default function Testimonials() {
 		}
 
 		.testimonials-section {
-			padding-top: 180px;
-			padding-bottom: 70px;
+			padding-top: 110px;
+			padding-bottom: 50px;
 			display: flex;
 			flex-direction: column;
 			align-items: center;
@@ -60,8 +25,8 @@ export default function Testimonials() {
 
 		@media (max-width: 840px) {
 			.testimonials-section {
-				padding-top: 140px;
-				padding-bottom: 40px;
+				padding-top: 90px;
+				padding-bottom: 30px;
 				width: 100%;
 				box-sizing: border-box;
 				overflow-x: hidden;
@@ -327,192 +292,7 @@ export default function Testimonials() {
     </div>
     <button className="modal-close is-large" aria-label="close" />
   </div>
-  <section className="testimonials-section">
-    <div className="container">
-      <div className="mb50 relative text-center">
-        <div className="testimonial-heading-wrapper animate fadeIn">
-          <div className="testimonial-rating-badge">
-            <span className="testimonial-rating-score">5.0</span>
-            <div className="testimonial-rating-details">
-              <div className="testimonial-stars-row">
-                <img src="/assets/img/_defaults/icon-sharp-stars.png" alt="5 stars rating" />
-              </div>
-              <span className="testimonial-reviews-count">from 200+ Reviews</span>
-            </div>
-          </div>
-          <h2 className="highlight-color title-lg uppercase testimonials-header">Patient Testimonials</h2>
-        </div>
-        <div className="mw1000 overflow-hidden testimonial-card-container">
-          <div className="swiper testimonialSwiper mb50 animate fadeIn">
-            <div className="swiper-wrapper">
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“Love it here super new to the med spa experience
-                      but Erika is amazing she listens and makes sure that I’m comfortable. Of
-                      course the results are also amazing they have a new customer locked in! Big
-                      shout out to Toni as well for being super accommodating and helpful she
-                      introduced me to this process and I’m super happy I did it! 10/10”</p>
-                    <p className="testimonial-author-name">Melissa Seide</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“I had a wonderful first time experience with a
-                      relaxing Hydrofacial And derma plane with Melissa. My experience and welcome
-                      From the first time I stepped in the door was amazing. I would highly
-                      recommend the secret little gem in Plantation Walk. So professional and you
-                      leave glowing and wanting to come back for more.”</p>
-                    <p className="testimonial-author-name">Melanie Alston</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“I had a wonderful experience at Samsara Aesthetics
-                      and Wellness Center. The space is beautiful, well appointed, and welcoming
-                      from the moment you walk in. Everyone on the team was warm, professional,
-                      and genuinely friendly.
-                      Ericka Laurent was absolutely incredible. With just a little Botox and a
-                      little filler, I feel ten years younger and completely refreshed. Her
-                      expertise, gentle approach, and eye for natural results made the entire
-                      experience comfortable and confidence boosting.
-                      I highly recommend visiting Samsara and booking an appointment with Ericka.
-                      You will be in excellent hands.”</p>
-                    <p className="testimonial-author-name">Alan Cohen</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“The perfect recovery, treatment kickstart my immune system! The staff there was so nice and personable. They made me feel so welcomed. Highly recommend them to anybody looking for treatments in the area! I will definitely be going back.”</p>
-                    <p className="testimonial-author-name">Veronika Vernachio</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“Michelle did a hydrofacial and my face looks and feels amazing. Highly recommend.”</p>
-                    <p className="testimonial-author-name">N. Fagan</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“Samsara Aesthetics is absolutely beautiful, every detail is thoughtfully done. The space is trendy, modern, and super clean. The staff is amazing from top to bottom and makes you feel comfortable the entire time. u l got a hydrafacial, tried Botox for the first time, and enjoyed the most relaxing massage. I loved everything so much that I decided to invest in my self-care and signed up for the membership and it is totally worth it! My face looks flawless, and I love that the estheticians are actual nurses.<br /><br />Highly recommend! If you stop by, tell the owner Toni that Elisa sent you, she’s the bomb! 💕<br />Thank you Samsara, see you next month! ✨💆🏽‍♀️”</p>
-                    <p className="testimonial-author-name">Elisa Dieme-Erlich</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“Maureen, the therapist was super cool. She worked out the knots under the shoulder blades and the kink in my neck. I walked out of there so relaxed.**** Also the hydro facial was much needed. Thank you, Michelle!<br />Made it a spa day!! It was much needed.”</p>
-                    <p className="testimonial-author-name">Gilda Burr</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“Highly satisfied and strongly recommend! They listened to all of my concerns and addressed each one individually. Michelle gave me a fantastic Hydrafacial!! 6 stars!”</p>
-                    <p className="testimonial-author-name">Kelly Hubbard</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“The HydraFacial with Michelle left my face feeling soothed, smooth, and refreshed, while the massage with Maureen tackled the tight spots all over my body and left me relaxed. Thanks ladies!!”</p>
-                    <p className="testimonial-author-name">Emma Gagnon</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“Beautiful clinic and Ericka is an amazing injector! My to go nurse for Botox and much more!”</p>
-                    <p className="testimonial-author-name">Martha Castells</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“Today was my first time visiting Samsara and I
-                      honestly couldn’t have asked for a better experience. From the moment I
-                      walked in everyone was so welcoming, and very knowledgeable. I felt so
-                      comfortable, and so happy with my results already. I will definitely be
-                      back. Thank you, Samsara!!!”</p>
-                    <p className="testimonial-author-name">Emma</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“Beyond grateful to be a part of the Samsara
-                      clientele as their focus is on wellness, not just cosmetics (including harsh
-                      chemicals thst are traditionally linked to cosmetic service). Care and
-                      thought is put into the products they use in addition to the services being
-                      done to all clients. Health is priority here!”</p>
-                    <p className="testimonial-author-name">Vicky</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“Absolutely delighted with the professionalism
-                      behind every esthetician in this business. Great quality of work. I’m so
-                      happy with all services I’ve got done and definitely a returning customer!”
-                    </p>
-                    <p className="testimonial-author-name">Liesl</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-              <div className="swiper-slide text-center">
-                <div className="mw1000">
-                  <div className="testimonial-card">
-                    <p className="testimonial-text">“I had a great experience. The office is beautiful
-                      and the staff very knowledgeable. I got the Forma Face sculpting and it was
-                      very calming with no downtime. Win win.👍”</p>
-                    <p className="testimonial-author-name">Shaista</p>
-                    <hr className="testimonial-author-divider" />
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="swiper-button-testimonial-prev">
-              <img src="/assets/img/_defaults/arrow-left-testimonial.svg" className="animate fadeIn" alt="Testimonials Plantation" />
-            </div>
-            <div className="swiper-button-testimonial-next">
-              <img src="/assets/img/_defaults/arrow-right-testimonial.svg" className="animate fadeIn" alt="Testimonials Plantation" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    <TestimonialSlider />
   <section className="pv75 bg-image animate zoomOutBg" style={{ '--bgImage': 'url(/assets/img/bg/marble-green-01.jpg)' } as React.CSSProperties}>
     <div className="container ps75">
       <div className="mw1600">

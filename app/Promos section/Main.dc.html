@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Holiday promos section</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="c02fff48-ff49-41f8-ab54-71597bc4dd8a" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&amp;family=Montserrat:wght@100;300;400&amp;display=swap">
+<style>
+body{margin:0;background:#fff}
+a{color:#004438}a:hover{color:#183A2B}
+.h{font-family:novecento-sans,'Jost',sans-serif;font-weight:300;text-transform:uppercase;margin:0}
+.bg-light{background:#F3F2F0 url(./assets/0b4999631f529a74a025545bb9a828ba.jpg) center/cover}
+.bg-green{background:#0E2E26 url(./assets/5640b7cae810a35cecf5e524d7c5148e.jpg) center/cover}
+.sh{box-shadow:0 2.8px 2.2px rgba(0,0,0,.02),0 6.7px 5.3px rgba(0,0,0,.028),0 12.5px 10px rgba(0,0,0,.035),0 22.3px 17.9px rgba(0,0,0,.042),0 41.8px 33.4px rgba(0,0,0,.05),0 100px 80px rgba(0,0,0,.07)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;padding:20px 30px;box-sizing:border-box;text-decoration:none;font-family:novecento-sans,'Jost',sans-serif;font-weight:300;font-size:16px;letter-spacing:1.6px;text-transform:uppercase}
+.btn-light{background:#F3F2F0 url(./assets/0b4999631f529a74a025545bb9a828ba.jpg) center/cover;color:#004438}
+.pill{border-radius:999px;padding:10px 22px;min-height:44px;cursor:pointer;font-family:novecento-sans,'Jost',sans-serif;font-weight:300;font-size:15px;letter-spacing:1.2px;text-transform:uppercase}
+.row{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;padding:20px 0;border-bottom:1px solid #E8E4DF}
+.reg{font-size:14px;color:#6B6B6B;text-decoration:line-through}
+.pr{font-family:novecento-sans,'Jost',sans-serif;font-weight:300;font-size:28px;color:#004438;min-width:104px;text-align:right}
+</style>
+</helmet>
+<section class="bg-light" style="padding:120px 24px;font-family:proxima-nova,'Montserrat',sans-serif;font-weight:300;font-size:16px;line-height:28.8px;color:#000">
+<div style="max-width:1200px;margin:0 auto">
+
+<div style="text-align:center">
+<h2 class="h" style="font-size:65px;line-height:78px"><span style="color:#A08E7D">Holiday</span> <span style="color:rgb(0,68,56)">Promos</span></h2>
+<div style="display:flex;align-items:center;justify-content:center;gap:24px;margin-top:16px">
+<span aria-hidden="true" style="width:120px;height:1px;background:#B5A596"></span>
+<span style="font-size:14.6px;letter-spacing:1.46px;text-transform:uppercase;color:#7D6B5B;font-weight:400">Exclusive savings for all Samsara patients</span>
+<span aria-hidden="true" style="width:120px;height:1px;background:#B5A596"></span>
+</div>
+<p style="margin:32px auto 0;max-width:680px;font-weight:100;font-size:23.4px;line-height:37.4px">Seasonal pricing on our most-loved treatments, available to new and existing patients.</p>
+</div>
+
+<div class="sh" style="margin-top:72px;background:#fff;display:flex;flex-wrap:wrap">
+
+<div class="bg-green" style="flex:1 1 360px;color:#fff;padding:56px 44px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px;text-align:center;align-items:center;justify-content:center">
+<div style="font-size:14.6px;letter-spacing:1.46px;text-transform:uppercase;color:#C9B9A8;font-weight:400">Featured offer</div>
+<h3 class="h" style="font-size:40px;line-height:48px;color:#fff">Platinum HydraFacial</h3>
+<p style="margin:0;color:#E4ECE8">Includes Red Light Therapy</p>
+<div class="h" style="font-size:96px;line-height:96px;color:#fff;margin-top:8px">$220</div>
+<div style="display:flex;gap:16px;align-items:center;font-size:14px;letter-spacing:1px;text-transform:uppercase">
+<span style="text-decoration:line-through;color:#C9D6CF">Regular $315</span>
+<span aria-hidden="true" style="width:1px;height:16px;background:#B5A596"></span>
+<span style="color:#E8D3B8;font-weight:400">Save $95</span>
+</div>
+<a href="#book" class="btn btn-light sh" style="margin-top:12px">Book now <span aria-hidden="true">→</span></a>
+</div>
+
+<div style="flex:999 1 560px;min-width:0;padding:48px clamp(24px,4vw,56px);box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<button class="pill" style="{{tabA}}" onClick="{{showA}}">Treatment packages</button>
+<button class="pill" style="{{tabB}}" onClick="{{showB}}">Injectables</button>
+<button class="pill" style="{{tabC}}" onClick="{{showC}}">Massage &amp; more</button>
+</div>
+
+<sc-if value="{{isA}}" hint-placeholder-val="{{ true }}">
+<p style="margin:28px 0 4px;font-size:14.6px;letter-spacing:1.46px;text-transform:uppercase;color:#7D6B5B;font-weight:400">25% off packages</p>
+<div class="row"><div style="flex:1 1 240px">3 Deluxe HydraFacials</div><span class="reg">$825</span><span class="pr">$619</span></div>
+<div class="row"><div style="flex:1 1 240px">3 SkinPen Microneedling</div><span class="reg">$750</span><span class="pr">$563</span></div>
+<div class="row"><div style="flex:1 1 240px">Laser Hair Removal, Small Area (6)</div><span class="reg">$720</span><span class="pr">$540</span></div>
+<div class="row"><div style="flex:1 1 240px">Laser Hair Removal, Medium Area (6)</div><span class="reg">$960</span><span class="pr">$720</span></div>
+<div class="row" style="border-bottom:0"><div style="flex:1 1 240px">IPL Full Face (3)</div><span class="reg">$1,350</span><span class="pr">$1,013</span></div>
+</sc-if>
+
+<sc-if value="{{isB}}" hint-placeholder-val="{{ false }}">
+<p style="margin:28px 0 4px;font-size:14.6px;letter-spacing:1.46px;text-transform:uppercase;color:#7D6B5B;font-weight:400">Injectable offers</p>
+<div class="row"><div style="flex:1 1 240px">Botox®</div><span class="reg">$13/unit</span><span class="pr">$11<span style="font-size:15px">/unit</span></span></div>
+<div class="row"><div style="flex:1 1 240px">Xeomin®</div><span class="reg">$10/unit</span><span class="pr">$9<span style="font-size:15px">/unit</span></span></div>
+<div class="row"><div style="flex:1 1 240px">Jeuveau®<div style="font-size:14px;color:#6B6B6B">Qualifying treatment, every 90 days</div></div><span class="pr">$40 off</span></div>
+<div class="row"><div style="flex:1 1 240px">Dermal Filler, 1 Syringe<div style="font-size:14px;color:#7D6B5B">Save $75</div></div><span class="reg">$700</span><span class="pr">$625</span></div>
+<div class="row" style="border-bottom:0"><div style="flex:1 1 240px">Dermal Filler, 2 Syringes<div style="font-size:14px;color:#7D6B5B">Save $175</div></div><span class="reg">$1,400</span><span class="pr">$1,225</span></div>
+</sc-if>
+
+<sc-if value="{{isC}}" hint-placeholder-val="{{ false }}">
+<p style="margin:28px 0 4px;font-size:14.6px;letter-spacing:1.46px;text-transform:uppercase;color:#7D6B5B;font-weight:400">25% off massage packages</p>
+<div class="row"><div style="flex:1 1 240px">3 Swedish Massages<div style="font-size:14px;color:#6B6B6B">60 minutes each</div></div><span class="reg">$420</span><span class="pr">$315</span></div>
+<div class="row" style="border-bottom:0"><div style="flex:1 1 240px">Individual Services<div style="font-size:14px;color:#6B6B6B">Including chemical peels, massages and other qualifying treatments</div></div><span class="pr">15% off</span></div>
+</sc-if>
+</div>
+</div>
+
+<div style="text-align:center;margin-top:64px">
+<p style="margin:0 auto;max-width:560px"><span class="h" style="color:#004438;font-size:20px;letter-spacing:1.6px">And more</span><br>Ask our team about additional holiday savings not listed above.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:28px">
+<a href="#book" class="btn sh" style="background:#004438;color:#fff">Book now <span aria-hidden="true">→</span></a>
+<a href="Offers.dc.html" class="btn btn-light sh" style="background-color:#fff">View all offers</a>
+</div>
+</div>
+
+</div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1300}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { tab: 'A' }; }
+  renderVals() {
+    const t = (this.state && this.state.tab) || 'A';
+    const on = 'background:#004438;color:#fff;border:1px solid #004438';
+    const off = 'background:#fff;color:#2B2B2B;border:1px solid #DAD5CF';
+    return {
+      isA: t === 'A', isB: t === 'B', isC: t === 'C',
+      tabA: t === 'A' ? on : off, tabB: t === 'B' ? on : off, tabC: t === 'C' ? on : off,
+      showA: () => this.setState({ tab: 'A' }),
+      showB: () => this.setState({ tab: 'B' }),
+      showC: () => this.setState({ tab: 'C' })
+    };
+  }
+}
+</script>
+</body>
+</html>
